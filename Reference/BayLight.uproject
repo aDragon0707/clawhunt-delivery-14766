@@ -1,0 +1,15 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.6",
+  "Category": "Games",
+  "Description": "Bay Light / Reference",
+  "DisableEnginePluginsByDefault": true,
+  "Modules": [
+    {
+      "Name": "BayLight",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": []
+}

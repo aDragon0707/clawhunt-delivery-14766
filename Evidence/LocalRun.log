@@ -1,0 +1,109 @@
+UTC 2026-12-29T14:53:10.8626055Z
+> .\Tests\RunLocal.cmd
+Survey.cpp
+Check.cpp
+Frames.cpp
+Drive.cpp
+survey weather=1 offset=1 reset=1 wrap=1 opaque=1
+PASS C01.closed
+PASS C02.steering
+PASS C02.return
+PASS C03.grip
+PASS C03.gravel
+PASS C03.brake
+PASS C04.brief
+PASS C04.freeze
+PASS C04.resume
+PASS C05.reverseStart
+PASS C05.retry
+PASS C05.miss
+PASS C05.interpolation
+PASS C05.reverseGate
+PASS C05.order
+PASS C05.noFinish
+PASS C05.shortcut
+PASS C05.barrier
+PASS C05.limit
+PASS C06.timeOnly
+PASS C06.lightsOnly
+PASS C06.neither
+PASS C06.bothInclusive
+PASS C07.noBonus
+PASS C07.bonus
+PASS C07.duskDeadline
+PASS C07.split
+PASS C07.transfer
+PASS C07.wetDeadline
+PASS C07.clear
+PASS C08.clean
+PASS C08.retryAll
+PASS C08.finishReset
+PASS C07.wetAccuracy
+PASS C08.pauseReset
+PASS C08.sweepOnce
+PASS C08.postGate
+PASS C07.unevenSplits
+PASS C05.edge
+tape=Victory frames=13398 changes=2145 state=CLEAR reason=NONE ticks=6983 bank=6413 lights=3 pauses=0 resets=0 reversals=0
+PASS Victory
+tape=TimeOnly frames=6411 changes=1034 state=LOST reason=LIGHTS MISSING ticks=6410 bank=0 lights=2 pauses=0 resets=0 reversals=0
+PASS TimeOnly
+tape=LightsOnly frames=8624 changes=1230 state=LOST reason=OVER PAR ticks=8623 bank=0 lights=3 pauses=0 resets=0 reversals=0
+PASS LightsOnly
+tape=Interrupt frames=3664 changes=549 state=RUN reason=NONE ticks=120 bank=0 lights=0 pauses=1 resets=1 reversals=1
+PASS Interrupt
+tape=Miss frames=1753 changes=254 state=LOST reason=MISSED GATE ticks=1752 bank=0 lights=0 pauses=0 resets=0 reversals=0
+PASS Miss
+tape=Crash frames=407 changes=2 state=LOST reason=HIT BARRIER ticks=406 bank=0 lights=0 pauses=0 resets=0 reversals=0
+PASS Crash
+checks=45 failed=0
+frame=Start mode=BRIEF tick=0 pixels=20de357d unpainted=0
+frame=Coast mode=RUN tick=239 pixels=ebb2f4c4 unpainted=0
+frame=Gate mode=RUN tick=1579 pixels=71913211 unpainted=0
+frame=Transfer mode=TRANSFER tick=6413 pixels=71ede271 unpainted=0
+frame=Rain mode=RUN tick=165 pixels=5cb1bd97 unpainted=0
+frame=Victory mode=CLEAR tick=6983 pixels=ef7f1472 unpainted=0
+frame=TimeOnly mode=LOST tick=6410 pixels=28e11242 unpainted=0
+frame=LightsOnly mode=LOST tick=8623 pixels=23d77990 unpainted=0
+frame=Pause mode=HOLD tick=1703 pixels=1e091cef unpainted=0
+clock=24 fps final=CLEAR PASS
+clock=30 fps final=CLEAR PASS
+clock=60 fps final=CLEAR PASS
+clock=90 fps final=CLEAR PASS
+clock=144 fps final=CLEAR PASS
+errors=0
+ALL LOCAL TESTS PASSED
+exit=0
+> .\Tests\Record.cmd
+Record.cpp
+Victory S1 G1 tick=1703 x=-0.21 v=28.02
+Victory S1 G2 tick=3299 x=-1.05 v=27.88
+Victory S1 G3 tick=4924 x=-0.19 v=27.93
+Victory S1 G4 tick=6413 x=-1.19 v=27.94
+Victory S2 G1 tick=1822 x=-0.21 v=25.39
+Victory S2 G2 tick=3571 x=-0.94 v=25.41
+Victory S2 G3 tick=5352 x=-0.18 v=25.49
+Victory S2 G4 tick=6983 x=-0.94 v=25.64
+Victory CLEAR NONE frames=13398 distance=1440.02 lights=3
+TimeOnly S1 G1 tick=1701 x=3.64 v=27.96
+TimeOnly S1 G2 tick=3296 x=-1.23 v=27.99
+TimeOnly S1 G3 tick=4921 x=-0.23 v=28.05
+TimeOnly S1 G4 tick=6410 x=-1.07 v=28.05
+TimeOnly LOST LIGHTS MISSING frames=6411 distance=1440.07 lights=2
+LightsOnly S1 G1 tick=2181 x=-0.21 v=20.32
+LightsOnly S1 G2 tick=4364 x=-0.81 v=20.48
+LightsOnly S1 G3 tick=6587 x=-0.21 v=20.62
+LightsOnly S1 G4 tick=8623 x=-0.79 v=20.57
+LightsOnly LOST OVER PAR frames=8624 distance=1440.07 lights=3
+Interrupt S1 G1 tick=1703 x=-0.23 v=28.03
+Interrupt S1 G2 tick=3299 x=-1.10 v=27.89
+Interrupt RUN NONE frames=3664 distance=4.27 lights=0
+Miss LOST MISSED GATE frames=1753 distance=345.10 lights=0
+Crash LOST HIT BARRIER frames=407 distance=39.97 lights=0
+exit=0
+> fc.exe /b Local\Candidate.inl Reference\Source\BayLight\Sim\Inputs.inl
+Comparing files LOCAL\Candidate.inl and REFERENCE\SOURCE\BAYLIGHT\SIM\INPUTS.INL
+FC: no differences encountered
+
+exit=0
+PASS identical trace.csv

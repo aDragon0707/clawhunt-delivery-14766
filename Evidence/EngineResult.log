@@ -1,0 +1,67 @@
+[Starter]
+Build engine-log-sha256 d6fbd23d9e1934385bed10b6ea20ba904a4b45cbdf3bd17f5c22e8871cad8fc2
+Result: Succeeded
+Total execution time: 36.44 seconds
+Make engine-log-sha256 e7249edfc28165b2d85721fc8b63e1e6e839332a0cd6be968f7f39d2697610ad
+BAY_ASSET /Game/Harbor/Survey saved=1
+BAY_ASSETS_READY BayLab
+Race engine-log-sha256 df4982a5a679f7fff2f6a70cd319d3c2ac619e5d270faba5312db2c4d9282e19
+BAY_BEGIN project=BayLab world=Survey preset=1 batch=1
+BAY_RESULT project=BayLab pass=1
+Pilot engine-log-sha256 4ccdd09a51d8bd3455d6fa00ee1b0ee264ddb8a89030cb2edefe03c6b7c8c37f
+BAY_BEGIN project=BayLab world=Survey preset=1 batch=0
+BAY_TOUR frame=16 s=0.000 x=0.000 rain=0 pass=1
+BAY_TOUR frame=54 s=8.000 x=2.000 rain=1 pass=1
+BAY_TOUR frame=70 s=0.000 x=0.000 rain=0 pass=1
+BAY_TOUR_DONE pass=1
+Live engine-log-sha256 7f407be27c50769e5650fdbb4178b8995c819fda27bfd1dde3cec9cd881f0229
+BAY_BEGIN project=BayLab world=Survey preset=1 batch=0
+BAY_TOUR frame=16 s=0.000 x=0.000 rain=0 pass=1
+BAY_TOUR frame=54 s=8.000 x=2.000 rain=1 pass=1
+BAY_TOUR frame=70 s=0.000 x=0.000 rain=0 pass=1
+BAY_TOUR_DONE pass=1
+[Reference]
+Build engine-log-sha256 1d0d82d2455a6e89a043cd4b85e116c5ef4a74e67c132aedfcb564667fe1bce4
+Result: Succeeded
+Total execution time: 43.71 seconds
+Make engine-log-sha256 ebd6adefdb18d77f835a3011f4d3ed6a08b9becca448fede250a33616e24055c
+BAY_ASSETS_READY BayLight
+Race engine-log-sha256 55274575959611a344d388c7fbffa30d712d2382c14325d16c53bc37ec9a5453
+BAY_BEGIN project=BayLight world=TimingLab preset=1 batch=1
+BAY_TAPE id=0 pass=1 bank=6413 ticks=6983
+BAY_TAPE id=1 pass=1 bank=0 ticks=6410
+BAY_TAPE id=2 pass=1 bank=0 ticks=8623
+BAY_TAPE id=3 pass=1 bank=0 ticks=120
+BAY_TAPE id=4 pass=1 bank=0 ticks=1752
+BAY_TAPE id=5 pass=1 bank=0 ticks=406
+BAY_RESULT project=BayLight pass=1
+Logged samples 5515
+Pilot engine-log-sha256 0b7ff26ead52aeaa98f60fabb1015d2d0b931a8d2a7cbb3da42bf3b4625cfed7
+BAY_BEGIN project=BayLight world=Breakwater preset=1 batch=0
+BAY_DRIVE_END id=1 pass=1
+BAY_DRIVE_END id=2 pass=1
+BAY_DRIVE_END id=4 pass=1
+BAY_DRIVE_END id=5 pass=1
+BAY_DRIVE_END id=0 pass=1
+BAY_DRIVE_END id=3 pass=1
+BAY_DRIVE_DONE pass=1
+Logged samples 5515
+Live engine-log-sha256 34de45430256b769865c2504a525148356df80447d3fd69df5ada9443fe86e9e
+BAY_BEGIN project=BayLight world=Breakwater preset=1 batch=0
+BAY_SHOT Brief
+BAY_SHOT Gate
+BAY_SHOT Transfer
+BAY_SHOT Rain
+BAY_SHOT Victory
+BAY_DRIVE_END id=0 pass=1
+BAY_SHOT Reverse
+BAY_SHOT Pause
+BAY_SHOT Reset
+BAY_DRIVE_END id=3 pass=1
+BAY_DRIVE_DONE pass=1
+Logged samples 2845
+Trial engine-log-sha256 66ddfcddd8f6e16b50c55cac3c29e2e7047613e9fedbfb1fd4645ed258d45537
+BAY_TRIAL_DONE steps=43 pass=1
+Automation BayLight.Rules Success
+Automation BayLight.Tapes Success
+Source: selected local UE 5.6.1 CL 44394996 markers. Host data excluded.

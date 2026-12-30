@@ -1,0 +1,10 @@
+case,requirement,max_points,status,points,build,environment,observed,evidence,notes
+P1,B01,10,UNTESTED,,,,,,
+P2,B02,12,UNTESTED,,,,,,
+P3,B03,10,UNTESTED,,,,,,
+P4,B04,14,UNTESTED,,,,,,
+P5,B05,14,UNTESTED,,,,,,
+P6,B06,10,UNTESTED,,,,,,
+P7,B07,12,UNTESTED,,,,,,
+P8,B05+B06,12,UNTESTED,,,,,,
+P9,B08+B09,6,UNTESTED,,,,,,
